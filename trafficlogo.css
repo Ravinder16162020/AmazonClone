@@ -1,0 +1,24 @@
+/* Traffic Signal Box */
+.traffic-box {
+    width: 100px;
+    height: 250px;
+    background-color: black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+
+/* Common Style for Lights */
+.light {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+/* Individual Light Colors */
+.red { background-color: red; }
+.yellow { background-color: yellow; }
+.green { background-color: green; }
